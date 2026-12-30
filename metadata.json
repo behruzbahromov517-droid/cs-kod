@@ -1,0 +1,6 @@
+{
+  "name": "CS Kodlar — CS 1.6 va CS2",
+  "description": "Counter-Strike 1.6 va CS2 uchun alohida ajratilgan konsol kodlari ma'lumotnomasi: o'zbekcha ma'nosi, misollar, qidiruv, nusxalash va CFG tuzuvchi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
